@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My First Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Alex<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, world! 👋</p>
+      <h1 class="hero-title">
+        I'm <span class="gradient-text">Alex</span>,<br />
+        a Web Developer.
+      </h1>
+      <p class="hero-subtitle">
+        I build beautiful, fast, and accessible websites — turning ideas into
+        digital experiences people love.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">See My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">About Me</span>
+        <h2>Who am I?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <div class="about-image-placeholder">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="60" cy="45" r="28" fill="url(#avatar-grad)"/>
+              <ellipse cx="60" cy="105" rx="46" ry="26" fill="url(#avatar-grad)"/>
+              <defs>
+                <linearGradient id="avatar-grad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#6366f1"/>
+                  <stop offset="1" stop-color="#8b5cf6"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="about-badge">
+            <span class="badge-icon">🚀</span>
+            <span>Open to work</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <h3>Passionate about crafting the web</h3>
+          <p>
+            I'm a front-end developer with a love for clean code and thoughtful
+            design. I started my journey with a simple text editor and an
+            internet connection — and I've been hooked ever since.
+          </p>
+          <p>
+            When I'm not coding, you'll find me exploring new technologies,
+            contributing to open source, or enjoying a good cup of coffee while
+            reading about UX trends.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <strong>10+</strong>
+              <span>Projects Built</span>
+            </div>
+            <div class="stat">
+              <strong>3+</strong>
+              <span>Years Learning</span>
+            </div>
+            <div class="stat">
+              <strong>∞</strong>
+              <span>Curiosity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I Know</span>
+        <h2>My Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card" data-delay="0">
+          <div class="skill-icon">🌐</div>
+          <h3>HTML & CSS</h3>
+          <p>Semantic markup and modern CSS including Flexbox, Grid, and animations.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-card" data-delay="100">
+          <div class="skill-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>Interactive UIs, DOM manipulation, async programming, and ES2024 features.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-card" data-delay="200">
+          <div class="skill-icon">⚛️</div>
+          <h3>React</h3>
+          <p>Component-based development with hooks, context, and state management.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+        </div>
+        <div class="skill-card" data-delay="300">
+          <div class="skill-icon">🎨</div>
+          <h3>UI / UX Design</h3>
+          <p>Designing accessible, user-friendly interfaces with Figma and design systems.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+        </div>
+        <div class="skill-card" data-delay="400">
+          <div class="skill-icon">🛠️</div>
+          <h3>Dev Tools</h3>
+          <p>Git, npm, Webpack, Vite, and a terminal that never rests.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-card" data-delay="500">
+          <div class="skill-icon">📱</div>
+          <h3>Responsive Design</h3>
+          <p>Pixel-perfect layouts that look great on every screen size.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I've Built</span>
+        <h2>Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card featured">
+          <div class="project-image" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">
+            <div class="project-image-icon">🛒</div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">CSS</span>
+              <span class="tag">API</span>
+            </div>
+            <h3>ShopEase — E-commerce App</h3>
+            <p>A fully responsive shopping experience with product listings, cart management, and smooth checkout flow.</p>
+            <div class="project-links">
+              <a href="#" class="project-link">Live Demo ↗</a>
+              <a href="#" class="project-link secondary">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background: linear-gradient(135deg, #10b981, #059669);">
+            <div class="project-image-icon">🌤️</div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Weather API</span>
+            </div>
+            <h3>WeatherNow</h3>
+            <p>Real-time weather dashboard with 7-day forecasts and beautiful animated icons.</p>
+            <div class="project-links">
+              <a href="#" class="project-link">Live Demo ↗</a>
+              <a href="#" class="project-link secondary">GitHub →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+            <div class="project-image-icon">📝</div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JS</span>
+            </div>
+            <h3>TaskFlow — To-Do App</h3>
+            <p>A productivity app with drag-and-drop tasks, categories, and local storage persistence.</p>
+            <div class="project-links">
+              <a href="#" class="project-link">Live Demo ↗</a>
+              <a href="#" class="project-link secondary">GitHub →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Say Hello</span>
+        <h2>Get In Touch</h2>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Let's build something great together</h3>
+          <p>Whether you have a project in mind, a question, or just want to say hi — my inbox is always open.</p>
+          <ul class="contact-links">
+            <li>
+              <span class="contact-icon">📧</span>
+              <a href="mailto:alex@example.com">alex@example.com</a>
+            </li>
+            <li>
+              <span class="contact-icon">💼</span>
+              <a href="#">LinkedIn Profile</a>
+            </li>
+            <li>
+              <span class="contact-icon">🐙</span>
+              <a href="#">GitHub Profile</a>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Hi Alex, I'd love to chat about..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-icon">→</span>
+          </button>
+          <p class="form-success" id="form-success">Thanks! I'll get back to you soon. 🎉</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-logo">Alex<span>.</span></p>
+        <p class="footer-copy">Built with ❤️ using HTML, CSS & JavaScript &mdash; &copy; 2026</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="GitHub">🐙</a>
+          <a href="#" aria-label="LinkedIn">💼</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
